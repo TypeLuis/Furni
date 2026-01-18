@@ -1,0 +1,2 @@
+- [Original Code](https://codepen.io/typeluis/pen/qBJgRbQ)
+- [Figma](https://www.figma.com/design/jRG9SgOe5qaC9gj1NNxls9/Furniture-Website--Landing-Page-UI-Design--Community-?node-id=0-1&p=f&t=Mncg4arblmgyAooG-0)
